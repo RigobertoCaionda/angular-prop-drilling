@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Product } from './cart.service';
 
 @Component({
   selector: 'app-root',
@@ -6,5 +7,16 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'angular-prop-drilling';
+  totalItems = 0;
+  items: Product[] = []
+
+  public onProductAddedToCart(product: Product) {
+    this.items.push(product)
+    this.totalItems = this.items.length;
+  }
+
+  public onCheckOutEvent() {
+    this.totalItems = 0;
+    this.items = []
+  }
 }

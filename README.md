@@ -1,27 +1,20 @@
-# AngularPropDrilling
+# 🔄 Angular – Demonstração de Prop Drilling
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.2.11.
+Este projeto tem como objetivo **ilustrar o problema do Prop Drilling** em aplicações Angular.  
+O exemplo mostra como o compartilhamento de estado através de múltiplos componentes pode se tornar **confuso e difícil de manter** quando dependemos apenas de `@Input()` e `@Output()`.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🚨 O que é Prop Drilling?
+Prop Drilling é quando um dado precisa ser passado de um componente "pai" até um componente "neto" (ou ainda mais profundo), **atravessando vários níveis de componentes intermediários** que não utilizam diretamente esse dado, mas são obrigados a repassá-lo.
 
-## Code scaffolding
+Isso cria:
+- 🔧 **Código verboso** (muitos `@Input` e `@Output` desnecessários)
+- 🔍 **Dificuldade de manutenção** (pequenas mudanças exigem alterações em vários componentes)
+- 🧩 **Acoplamento excessivo** (componentes perdem a independência)
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## 🛠 Tecnologias
+- [Angular](https://angular.io/)
+- Comunicação com `@Input()` e `@Output()`

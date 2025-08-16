@@ -1,0 +1,2 @@
+<h3>Produtos disponíveis</h3>
+<app-produto *ngFor="let p of products" [product]="p" (productAdded)="onProductAdded($event)"></app-produto>
